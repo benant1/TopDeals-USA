@@ -1,0 +1,40 @@
+:root{--bg:#0f0f10;--panel:#151515;--muted:#9a9a9a;--accent:#ff6b2b;--white:#f8f5f0}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial;background:var(--bg);color:var(--white)}
+.admin-app{display:flex;min-height:100vh}
+.sidebar{width:220px;background:var(--panel);padding:22px;border-right:1px solid #1a1a1a}
+.sidebar .brand{font-weight:800;font-size:1.1rem;margin-bottom:18px}
+.sidebar .brand span{color:var(--accent)}
+.sidebar nav ul{list-style:none;padding:0;margin:0}
+.sidebar nav li{padding:10px 12px;border-radius:8px;color:var(--muted);cursor:pointer;margin-bottom:6px}
+.sidebar nav li.active{background:linear-gradient(90deg,rgba(255,107,43,0.08),transparent);color:var(--white)}
+.main{flex:1;padding:20px}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.topbar h1{font-size:1.2rem}
+.topbar .actions button{background:transparent;border:1px solid #2a2a2a;color:var(--white);padding:8px 12px;border-radius:8px;cursor:pointer}
+.section{display:none}
+.section.active{display:block}
+.cards{display:flex;gap:12px;margin-bottom:18px}
+.card{background:linear-gradient(180deg,#1a1a1a,#141414);padding:14px;border-radius:12px;border:1px solid #222;box-shadow:0 6px 18px rgba(0,0,0,0.4)}
+table{width:100%;border-collapse:collapse;background:linear-gradient(180deg,#0f0f0f,#121212);border:1px solid #1a1a1a;border-radius:10px;overflow:hidden}
+thead th{background:#0d0d0d;padding:12px;text-align:left;color:var(--muted);font-size:.95rem}
+tbody td{padding:12px;border-top:1px solid #1a1a1a}
+button.action{background:var(--accent);border:none;color:#fff;padding:8px 12px;border-radius:8px;cursor:pointer;box-shadow:0 6px 14px rgba(255,107,43,0.08)}
+.welcome{color:var(--muted);margin-top:12px}
+.product-form{background:linear-gradient(180deg,#111,#0b0b0b);padding:14px;border-radius:10px;border:1px solid #1a1a1a;margin-bottom:14px}
+.product-form .fields{display:flex;gap:8px;flex-wrap:wrap}
+.product-form input{padding:10px;border-radius:8px;border:1px solid #222;background:#0a0a0a;color:var(--white);min-width:160px}
+.product-form h3{margin:0 0 8px 0}
+ .affiliate-note{font-size:.78rem;color:var(--muted);margin-top:8px}
+@media(max-width:800px){
+  .admin-app{flex-direction:column}
+  .sidebar{display:block;width:100%;border-right:none;border-bottom:1px solid #1a1a1a;padding:16px}
+  .sidebar nav li{padding:10px 10px}
+  .main{padding:16px}
+  .topbar{flex-direction:column;align-items:flex-start;gap:12px}
+  .cards{flex-direction:column}
+  .card{width:100%}
+  .product-form .fields{flex-direction:column}
+  .product-form input{width:100%;min-width:0}
+  table{font-size:.95rem}
+}
